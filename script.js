@@ -11,7 +11,7 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 document.getElementById('year').textContent = new Date().getFullYear();
 
 // Replace this address with the official PLAYWORK enquiry email before publishing.
-const ENQUIRY_EMAIL = 'YOUR-EMAIL@example.com';
+const ENQUIRY_EMAIL = 'vaasu6801@gmail.com';
 document.getElementById('enquiryForm').addEventListener('submit', event => {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
