@@ -1,4 +1,3 @@
-[Uploading README.md…]()
 # PLAYWORK — Sports & Experiences
 
 A responsive, static marketing website for PLAYWORK, designed with a dark charcoal / white / electric-lime visual identity.
